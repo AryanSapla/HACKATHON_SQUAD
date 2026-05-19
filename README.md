@@ -62,7 +62,6 @@ Output:
 - `tests/sample1.in`: smoke-test input
 - `tests/sample1.out`: expected output for the sample
 - `tests/stress_test.py`: randomized verifier against brute force on small graphs
-- `.github/workflows/build.yml`: CI compile + sample run
 - `.vscode/tasks.json`: build/run tasks for VS Code
 
 ## Verification
